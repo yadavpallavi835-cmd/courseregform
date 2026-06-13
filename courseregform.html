@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background-color: black;
+        color: white;
+        font-family: sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Course Registration Form</h1>
+    <form
+      action="https://www.amazon.in/"
+      autocomplete="on"
+      autocorrect="on"
+      autocapitalize="on"
+    >
+      <table>
+        <tr>
+          <td><label for="fname">First Name</label></td>
+          <td>
+            <input
+              name="fname"
+              id="fname"
+              type="text"
+              required
+              placeholder="Ex: PALLAVI"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="surname">Surname</label></td>
+          <td>
+            <input id="surname" type="text" required placeholder="Ex: YADAV" />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="mobile number">Mobile Number</label></td>
+          <td><input id="mobile number" type="tel" required /></td>
+        </tr>
+        <tr>
+          <td><label for="email">Email</label></td>
+          <td>
+            <input
+              id="email"
+              type="email"
+              required
+              placeholder="example@gmail.com"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="">Password</label></td>
+          <td><input type="password" required /></td>
+        </tr>
+        <tr>
+          <td><label for="">Confirm Password</label></td>
+          <td><input type="password" required /></td>
+        </tr>
+        <tr>
+          <td><label for="">Date of Birth</label></td>
+          <td><input type="date" required /></td>
+        </tr>
+        <tr>
+          <td><label for="">Age</label></td>
+          <td><input type="number" required /></td>
+        </tr>
+        <tr>
+          <td><label for="">Gender</label></td>
+          <td>
+            <input type="radio" name="gender" />
+            <label>Male</label>
+            <input type="radio" name="gender" />
+            <label>Female</label>
+            <input type="radio" name="gender" />
+            <label>Others</label>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="country">Select Country</label></td>
+          <td>
+            <select name="country" id="country">
+              <option value="INDIA">INDIA</option>
+              <option value="CHINA">CHINA</option>
+              <option value="USA">USA</option>
+              <option value="GERMANY">GERMANY</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td><label>Upload Photo</label></td>
+          <td><input type="file" required /></td>
+        </tr>
+
+        <tr>
+          <td><label>Select Course</label></td>
+          <td>
+            <select>
+              <option>Java Full Stack Developer</option>
+              <option>MERN Stack Developer</option>
+              <option>Frontend Developer</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="mode">Delivery Mode</label></td>
+          <td>
+            <input id="mode" type="radio" name="mode" /> Online
+            <input id="mode" type="radio" name="mode" /> Offline
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="institution name">Institution Name</label></td>
+          <td><input id="institution name" type="text" /></td>
+        </tr>
+
+        <tr>
+          <td><label for="comments">Comments</label></td>
+          <td><input id="comments" type="text" /></td>
+        </tr>
+
+        <tr>
+          <td></td>
+          <td>
+            <button type="submit">SUBMIT</button>
+          </td>
+        </tr>
+      </table>
+    </form>
+  </body>
+</html>
